@@ -1,5 +1,7 @@
 # 🏎️ URBAN RUSH 3D
 
+## 🎮 [PLAY NOW — Launch Game](https://ryan-woe.github.io/urban-rush-3d/)
+
 ### An Immersive 3D Urban Racing Experience
 
 URBAN RUSH 3D is an independent browser-based 3D racing game built with JavaScript and Three.js.
